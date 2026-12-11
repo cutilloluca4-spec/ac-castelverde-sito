@@ -111,7 +111,7 @@ SQUADRE = {
         "giornate": 13,
         "casa": (CAMPO_CASTELVERDE, "14:30", "sab"),
         "calendario": [   # date di domenica; None = turno di riposo
-            (1, "2026-09-20", "2027-01-17", "Casalbuttano", True),
+            (1, "2026-09-20", "2027-01-17", "Casalbuttano", False),   # inversione di campo: andata a Casalbuttano, ritorno a Castelverde
             (2, "2026-09-27", "2027-01-24", "Soresinese", False),
             (3, "2026-10-04", "2027-01-31", None, False),
             (4, "2026-10-11", "2027-04-25", "Oratorio Cava Digidue", False),
