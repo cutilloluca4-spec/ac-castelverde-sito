@@ -147,7 +147,9 @@ def leggi_tuttocampo(sq, cfg, oggi):
     # rilegge le giornate recenti non concluse (partite da giocare, rinviate, risultati non ancora inseriti)
     da_rileggere = (oggi - dt.timedelta(days=GIORNI_RILETTURA)).isoformat()
     for n, partite in list(gia.items()) if "--solo-archivio" not in sys.argv else []:
-        if date.get(int(n), "") >= da_rileggere and any(p["gol_casa"] is None for p in partite):
+        # conta anche la data reale della partita (recuperi giocati dopo la data del calendario)
+        recente = max([date.get(int(n), "")] + [p.get("data") or "" for p in partite])
+        if recente >= da_rileggere and any(p["gol_casa"] is None for p in partite):
             del gia[n]
     if "--solo-archivio" in sys.argv:
         return [x for n in range(1, ultima + 1) for x in gia.get(str(n), [])]
