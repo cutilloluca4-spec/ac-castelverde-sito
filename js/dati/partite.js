@@ -5,10 +5,10 @@
    LND (strumenti/calendari_lnd.py) e i risultati di Tuttocampo.
    Per correggere un dato: cambia calendari_lnd.py e rilancia il programma.
 
-   Aggiornato il 21/12/2026
+   Aggiornato il 22/12/2026
    ================================================================== */
 
-const AGGIORNAMENTO = "21/12/2026";
+const AGGIORNAMENTO = "22/12/2026";
 const CAMPO_CASA = "C.S. Comunale N.1 · Via dei Gerani, Castelverde";
 
 const PARTITE = [
@@ -122,7 +122,7 @@ const PARTITE = [
 const CLASSIFICHE = {
   "prima-squadra": {
     "titolo": "Seconda Categoria · Girone H",
-    "aggiornata": "2026-12-21",
+    "aggiornata": "2026-12-22",
     "linkUfficiale": "https://www.tuttocampo.it/Lombardia/SecondaCategoria/GironeHCremona/Classifica",
     "squadre": [
       {
@@ -321,7 +321,7 @@ const CLASSIFICHE = {
   },
   "juniores": {
     "titolo": "Regionale Under 19 · Girone F",
-    "aggiornata": "2026-12-21",
+    "aggiornata": "2026-12-22",
     "linkUfficiale": "https://www.tuttocampo.it/Lombardia/JunioresRegionaliU19/GironeF/Classifica",
     "squadre": [
       {
@@ -508,7 +508,7 @@ const CLASSIFICHE = {
   },
   "allievi": {
     "titolo": "Provinciale Under 17 · Girone B",
-    "aggiornata": "2026-12-21",
+    "aggiornata": "2026-12-22",
     "linkUfficiale": "https://www.tuttocampo.it/Lombardia/AllieviProvincialiU17/GironeBCremona/Classifica",
     "squadre": [
       {
@@ -561,13 +561,13 @@ const CLASSIFICHE = {
       },
       {
         "nome": "Torrazzo Malagnino DG2",
-        "pt": 24,
-        "g": 11,
-        "v": 8,
+        "pt": 27,
+        "g": 12,
+        "v": 9,
         "n": 0,
         "p": 3,
-        "gf": 72,
-        "gs": 20,
+        "gf": 90,
+        "gs": 21,
         "noi": false,
         "stemma": "assets/img/avversari/torrazzo-malagnino-dg2.webp"
       },
@@ -644,18 +644,6 @@ const CLASSIFICHE = {
         "stemma": "assets/img/avversari/san-luigi.webp"
       },
       {
-        "nome": "Oratorio Cava Digidue",
-        "pt": 0,
-        "g": 10,
-        "v": 0,
-        "n": 0,
-        "p": 10,
-        "gf": 13,
-        "gs": 100,
-        "noi": false,
-        "stemma": "assets/img/avversari/oratorio-cava-digidue.webp"
-      },
-      {
         "nome": "Persico Dosimo",
         "pt": 0,
         "g": 10,
@@ -666,12 +654,24 @@ const CLASSIFICHE = {
         "gs": 109,
         "noi": false,
         "stemma": "assets/img/avversari/persico-dosimo.webp"
+      },
+      {
+        "nome": "Oratorio Cava Digidue",
+        "pt": 0,
+        "g": 11,
+        "v": 0,
+        "n": 0,
+        "p": 11,
+        "gf": 14,
+        "gs": 118,
+        "noi": false,
+        "stemma": "assets/img/avversari/oratorio-cava-digidue.webp"
       }
     ]
   },
   "giovanissimi": {
     "titolo": "Provinciale Under 15 · Girone C",
-    "aggiornata": "2026-12-21",
+    "aggiornata": "2026-12-22",
     "linkUfficiale": "https://www.tuttocampo.it/Lombardia/GiovanissimiProvincialiU15/GironeCCremona/Classifica",
     "squadre": [
       {
