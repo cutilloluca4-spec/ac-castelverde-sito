@@ -247,7 +247,31 @@ def classifica(tc, cfg):
     return righe
 
 
+# Nomi troppo lunghi per le classifiche e le schede del sito: si mostrano abbreviati.
+# Solo il nome mostrato cambia (lo stemma e il riconoscimento della squadra restano uguali).
+NOMI_BREVI = {
+    "Primavera Bassa Cremonese": "Prim. Bassa Cremonese",
+}
+
+
+def nome_breve(nome):
+    return NOMI_BREVI.get(nome, nome)
+
+
 def scrivi_js(partite, classifiche, oggi):
+    partite = [dict(p, avversario=nome_breve(p.get("avversario"))) for p in partite]
+    classifiche = json.loads(json.dumps(classifiche))      # copia: l'archivio resta con i nomi completi
+    def accorcia(x):
+        if isinstance(x, dict):
+            for k, v in x.items():
+                if k == "nome" and isinstance(v, str):
+                    x[k] = nome_breve(v)
+                else:
+                    accorcia(v)
+        elif isinstance(x, list):
+            for v in x:
+                accorcia(v)
+    accorcia(classifiche)
     righe = ",\n".join("  " + json.dumps(p, ensure_ascii=False) for p in partite)
     js = """/* ==================================================================
    A.C. Castelverde — js/dati/partite.js
